@@ -1,0 +1,16 @@
+name = "FAFCraft"
+version = 1
+copyright = "2025"
+description = "Adds ACU-style upgrade system to all mobile units. Units can field-upgrade with faction-specific enhancements like cloaking, stealth, shields, and weapon upgrades."
+author = "Community Mod"
+url = ""
+uid = "62bdf4d1-4b08-4707-a374-ce1bf1b4edea"
+selectable = true
+enabled = true
+exclusive = false
+ui_only = false
+requires = {}
+requiresNames = {}
+conflicts = {}
+before = {}
+after = {}

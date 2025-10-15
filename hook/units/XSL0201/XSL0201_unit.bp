@@ -1,0 +1,94 @@
+-- FAFCraft: Add enhancements to Seraphim T1 Tank (Thaam)
+UnitBlueprint {
+    Merge = true,
+    BlueprintId = 'xsl0201',
+
+    -- Add SHOWQUEUE category to display enhancement UI
+    AddCategories = {
+        'SHOWQUEUE',  -- Shows the build/enhancement queue panel
+    },
+
+    -- Add build capabilities for self-upgrading
+    Economy = {
+        BuildRate = 5,  -- Build power for self-upgrades (low but enough)
+    },
+
+    -- Add intel capabilities for cloaking (will be enabled by enhancement)
+    Intel = {
+        Cloak = true,  -- Has cloaking capability (disabled until enhancement)
+        RadarStealth = true,  -- Also radar stealth when cloaked
+        SonarStealth = true,  -- Also sonar stealth when cloaked
+        ReactivateTime = 2,  -- Time to re-cloak after firing
+    },
+
+    -- Add enhancements
+    Enhancements = {
+        -- Cloaking Enhancement
+        PersonalCloaking = {
+            Slot = 'Back',
+            BuildCostEnergy = 600,    -- Same as T1 tank energy cost
+            BuildCostMass = 56,        -- Same as T1 tank mass cost
+            BuildTime = 150,           -- Faster than building a new tank (266)
+
+            -- Use existing game icon as placeholder (Cybran ACU stealth system)
+            Icon = 'stealthsystem',
+            Name = 'Personal Cloaking',
+            Description = 'Adds personal cloaking field generator to the unit',
+            
+            EnableCloak = true,
+            MaintenanceConsumptionPerSecondEnergy = 5,  -- Energy drain while cloaked
+            
+            UpgradeUnitAmbientBones = {
+                'XSL0201',  -- Unit root bone for upgrade effects
+            },
+        },
+        
+        -- Remove option (to remove enhancements)
+        PersonalCloakingRemove = {
+            Slot = 'Back',
+            BuildCostEnergy = 1,
+            BuildCostMass = 1,
+            BuildTime = 1,
+
+            -- Use existing game icon as placeholder
+            Icon = 'stealthsystem',
+            Name = 'Remove Cloaking',
+            Description = 'Remove personal cloaking enhancement',
+            
+            RemoveEnhancements = {
+                'PersonalCloaking',
+            },
+            
+            Prerequisite = 'PersonalCloaking',
+        },
+        
+        -- Future enhancement slots
+        Slots = {
+            Back = {
+                name = 'Back',
+                x = 0,
+                y = -10,
+            },
+            LCH = {
+                name = 'Left',
+                x = -20,
+                y = -10,
+            },
+            RCH = {
+                name = 'Right', 
+                x = 20,
+                y = -10,
+            },
+        },
+    },
+    
+    General = {
+        UpgradesFrom = '',  -- Can't upgrade from anything
+        UpgradesTo = '',    -- Doesn't upgrade to anything else
+        
+        -- Add command caps for enhancements
+        CommandCaps = {
+            RULEUCC_Pause = true,  -- Allow pausing enhancement construction
+        },
+    },
+}

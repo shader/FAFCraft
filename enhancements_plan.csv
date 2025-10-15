@@ -1,0 +1,80 @@
+Researches/Abilities,,,,,,
+Faction,Upgrade,Mass Cost Proportion relative to unit price,Energy Cost relative to unit price,Energy Drain over time,Units affected,Notes
+UEF,Full Engineering Suite,,,,T2 Combat Engineer,
+UEF,Fire Damage AOE Shells,,,,"All units with explosive capabilities (Battleships, Destroyers, Tac Missile launchers, T1-T3 Artillery)",
+UEF,Floating Amphibious,,,,All non-amphibious land units,
+UEF,Radar Jamming,,,yes,"T2 Cruiser, T1-T3 Radar, T3 Spy Plane, T3 ASF",
+UEF,Radar Stealth Field,,,yes,Shield Generators,
+UEF,Personal Shield,,,yes,All Units without shields,
+UEF,Shield Field,,,yes,Units with Personal Shields,
+UEF,Teleportation,,,yes,T3 Dropship,"Pull from SACU teleporter, should be scaled to be very expensive"
+UEF,The Billy Enhanced Tac Missile Launcher,,,,"T2 Tac Missile Launchers, T2 Cruisers, T3 Mobile Missile Launcher","Adds an extra missile slot that can hold one missile, and a button for launching it. Pull from ACU upgrade"
+,,,,,,
+,,,,,,
+Aeon,Sacrifice,,,,All Units,
+Aeon,Wall Vision,,,,T1 Wall,Grants vision capabilities to the T1 walls
+Aeon,Reclaim Capability,,,,All Land and naval units (except Harbs Engis and SACUS),Grants reclaim capabilities to all land units
+Aeon,Personal Shield,,,yes,All Units without shields,
+Aeon,Shield Field,,,yes,Units with Personal Shields,
+Aeon,Hover Amphibious,,,,All non-amphibious land units,
+Aeon,Rapid Fire,1.5,2,,Artillery,"2x multiplier, single upgrade"
+Aeon,Fire Rate Increase,1.5,2,,T2 Point Defense,"2x multiplier, single upgrade"
+Aeon,Tac Missile Lure,,,,"Cruisers, Battleships",Adds the T2 Aeon Tac Missile Defense projectile launcher
+Aeon,Omni Sensor,,,yes,Eyes of the Universe,Grants the Eyes of the universe vision region omni sensor within region
+,,,,,,
+,,,,,,
+Cybran,EMP Shells,,,,"All Artillery Units/buildings, Bombers, Battleships, Tac Missiles, and exploding units",OP? Maybe. Do I care? No.
+Cybran,Personal Stealth,,,yes,All Units without stealth,
+Cybran,Personal Cloaking,,,yes,All Units,"Should be pricy, and drain lots of energy"
+Cybran,Radar Stealth Field,,,yes,"T2 Shield Generator, SACU, ACU",
+Cybran,Cloaking Field,,,yes,T2 Stealth Field Generator,
+Cybran,Omni Sensor,,,yes,Perimeter Monitoring System,Makes this structure useful late game relative to just building more T3 Omni Sensors
+Cybran,Submersible,,,,Torpedo/Sonar Buildings,"T3 Torpedo defense is amphibious, No reason T1-T2 should be upgradeable to be"
+Cybran,Water Floor Walking Amphibious,,,,"non-amphibious land units, including Scathis","Like the T3 brick, the units walk on the floor underwater"
+Cybran,Tac Missile Reflection,,,,All Units with Tactical Missile Defense,
+Cybran,Wall Self Destruct (pull from T2 Suicide Unit),,,,T1 Wall,"Yes, this does turn T1 walls into landmines. Awesome, right? Cost should be about the cost of building a T2 Beetle unit"
+,,,,,,
+,,,,,,
+,,,,,,
+Seraphim,Chrono Dampener Field,,,yes,"Units with shield Fields (Mobile shield generators, Shield Generator Buildings, any unit upgraded with shield Field)",Pull Effect from ACU Upgrade
+Seraphim,Death Ball Lightning,,,,"SACU, ACU, Experimental Bomber, T3 and T2 Shield Generators, T3 Power Generators",Pull Effect from Ythotha Death
+Seraphim,Air Unit Death Vision,,,,All Air units (except t1 Air Scout),
+Seraphim,Stationary Cloaking,,,yes,"All land units (including Experimental Ythotha), except t1 land Scout",
+Seraphim,Submersible,,,,All non-submersible naval units,
+Seraphim,Hover Amphibious,,,,All non-amphibious land units,
+Seraphim,Tac Missile Launcher,,,,T3 Battleship,Take the one on the cruiser and add it here. Launch point should be same place nuke launches from
+Seraphim,Fire Rate +,1.5,2,,T2 Point Defense,"2x multiplier, single level of upgrade"
+Seraphim,Personal Shield,,,yes,All Units without shields,
+Seraphim,Shield Field,,,yes,Units with Personal Shields,
+Seraphim,Restoration Field,,,yes,Units with Shield Generators,
+Seraphim,Lightning AA,,,yes,Ythotha Experimental Assault Bot,
+,,,,,,
+,,,,,,
+All Factions,Regeneration,,,,All Units and Structures,
+All Factions,T2 Cruiser Omni,,,,T2 Cruiser,
+All Factions,T1 PD Mortar Launcher,,,,T1 Point Defense,Adds a T1 Artillery Turret to T1 Point Defenses
+All Factions,T1 sub Torpedo defense,,,,T1 Subs,If they don't have this already
+All Factions,T2 Radar Omni Sensor,,,,T2 Radar,"Cuz Why not? With all the extra Jamming and cloaking and stealth effects, makes sense to have sooner omni capability at lower cost, Ideally getting this would make upgrading to T3 cheaper, but that isn't necessary first pass"
+All Factions,T3 Aircraft Carrier Radar Jamming,,,,T3 Aircraft Carrier,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+Upgrades,,,,,,
+All Factions,Fire Range Increase,1,1,,Artillery,"20% Increase, Maybe have multiple consecutive levels"
+All Factions,Accuracy Increase,0.5,1,,Artillery,50% Improvement (maybe have multiple consecutive levels)
+All Factions,Damage Increase,0.25,0.5,,All Units and structures that do damage,"20% improvement, Maybe have multiple consecutive levels"
+All Factions,Health Increase,0.5,1,,All Units and structures,"20% improvement, calculated before veterancy Maybe have multiple consecutive levels"
+All Factions,Speed Increase,0.5,1,,All Units,"10% improvement, Maybe have multiple consecutive levels"
+All Factions,Sight range Increase,0.25,1.5,,All Units,"10% improvement, Maybe have multiple consecutive levels"
+All Factions,Radar Range Increase,0.5,2,yes,All Units with Radar,"10% improvement, Maybe have multiple consecutive levels, increase energy drain proportionally"
+All Factions,Sonar Range Increase,0.1,0.5,yes,All Units with Sonar,"20% improvement, Maybe have multiple consecutive levels, increase energy drain proportionally "
+All Factions,Shield Generator Radius Increase,0.75,1,yes,All Units with Shield Generators,"20% improvement, Maybe have multiple consecutive levels, increase energy drain proportionally"
+All Factions,Stealth Field Radius Increase,0.25,1,yes,All Units/Structures with Stealth Fields,"20% improvement, Maybe have multiple consecutive levels, increase energy drain proportionally"
+All Factions,Torpedo Range Increase,0.2,1,,All Units/Structures with Torpedo launchers,"10% improvement, Maybe have multiple consecutive levels"
+All Factions,Death Nuke Size/Damage Increase,1,3,,"SACUs, ACUs, Ythotha, Experimental Resource Generator","50% improvement, Maybe have multiple consecutive levels"
+All Factions,Build Rate Increase,0.5,2,,"All Factories, and build capable units (including missile launchers)","20% improvement, Maybe have multiple consecutive levels"
+All Factions,Build / Reclaim Range Increase,0.5,1,,All units with reclaim capabilities,"20% improvement, Maybe have multiple consecutive levels"
+All Factions,Fire Range Increase (non-artillery),0.5,1,,All non-artillery units,"10% improvement, Maybe have multiple consecutive levels"
+All Factions,Mass Extraction,0.5,1,yes,All Mass Extractors,"10% improvement, Maybe have multiple consecutive levels"
+All Factions,Energy Production,0.5,1,,All power generators,"20% improvement, Maybe have multiple consecutive levels"
